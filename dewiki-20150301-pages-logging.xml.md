@@ -1,4 +1,4 @@
-# [dewiki-20150301-pages-logging.xml](https://dumps.wikimedia.org/dewiki/20150301/dewiki-20150301-pages-logging.xml.gz)
+* [dewiki-20150301-pages-logging.xml](https://dumps.wikimedia.org/dewiki/20150301/dewiki-20150301-pages-logging.xml.gz)
 * All positive odd namespaces are discussion pages:
 
 | Key | Namespace |
